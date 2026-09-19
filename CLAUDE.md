@@ -295,6 +295,7 @@ Top bar background:   #171717
 - `docs/implementation-plan.md` — Architecture, file structure, phase details
 - `docs/user-flows.md` — 11 detailed user flow scenarios
 - `docs/visual-editor-extensions.md` — Competitive landscape and comparison
+- `docs/brainstorm.md` — Uncommitted idea backlog (feeds `specs/` then `plans/`)
 - `/docs` route — Built-in setup guide with framework-specific instructions
 
 ## Known Issues & Root Causes
