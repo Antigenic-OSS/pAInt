@@ -221,6 +221,7 @@ When to run each:
 
 - In-app docs: `/docs`
 - Idea backlog: `docs/brainstorm.md`
+- Connected-repo plan: `docs/connected-repo-plan.md`
 - Contributor guide: `CONTRIBUTING.md`
 - Code of conduct: `CODE_OF_CONDUCT.md`
 - Security reporting: `SECURITY.md`
